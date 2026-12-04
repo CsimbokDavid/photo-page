@@ -116,7 +116,7 @@
   })).filter((p) => p.images.length);
 
   /* ============================================================
-     MAPPA-ALAPÚ POSZTOK: photo/img/<mappa>/ = 1 poszt
+     MAPPA-ALAPÚ POSZTOK: img/<mappa>/ = 1 poszt
      - a mappában lévő képek névsorrendben = lapozási sorrend
      - desc.txt: 1. sor(ok) = leírás, opcionálisan
          kategoria: paros     link: https://www.instagram.com/p/...
@@ -127,7 +127,7 @@
      ============================================================ */
   const IMG_RE = /\.(jpe?g|png|webp|avif|gif)$/i;
   const byName = (a, b) => a.localeCompare(b, "hu", { numeric: true, sensitivity: "base" });
-  const POSTS_DIR = (CFG.postsFolder || "photo/img/").replace(/\/?$/, "/");
+  const POSTS_DIR = (CFG.postsFolder || "img/").replace(/\/?$/, "/");
 
   // a) Helyi fejlesztői szerver (pl. python -m http.server) mappalistája
   async function listDir(path) {
@@ -281,7 +281,7 @@
     if (local.length) return renderGrid(local);
     if (CFG.instagramPosts && CFG.instagramPosts.length) return renderEmbeds(CFG.instagramPosts);
     renderGrid(demo);
-    showNote('Demó képek láthatók. Az Instagram összekötéséhez töltsd ki a <code>photo/js/config.js</code> fájlt.');
+    showNote('Demó képek láthatók. Az Instagram összekötéséhez töltsd ki a <code>js/config.js</code> fájlt.');
   })();
 
   /* ---- Kategória szűrő ---- */

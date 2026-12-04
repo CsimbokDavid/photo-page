@@ -1,10 +1,10 @@
 /* ============================================================
    INSTAGRAM BEÁLLÍTÁSOK – csak ezt a fájlt kell szerkeszteni
-   Részletes útmutató: photo/INSTAGRAM-BEKOTES.md
+   Részletes útmutató: INSTAGRAM-BEKOTES.md
    ============================================================
 
    Sorrend: 1) Behold feed (+ mappás és saját képek a végén)
-            2) mappás posztok (photo/img/<mappa>/) + localPosts
+            2) mappás posztok (img/<mappa>/) + localPosts
             3) kézzel beágyazott Instagram posztok
             4) demó mintaképek, ha semmi nincs kitöltve
    ============================================================ */
@@ -12,15 +12,15 @@
 window.SITE_CONFIG = {
   instagramHandle: "throughdorothyslens",
 
-  // MAPPÁS POSZTOK – minden almappa a photo/img/-ben 1 lapozható poszt.
+  // MAPPÁS POSZTOK – minden almappa a img/-ben 1 lapozható poszt.
   // Új poszt: új mappa (pl. "13-nyari-portre") képekkel + desc.txt, commit, push.
   //   desc.txt:  1. sor = leírás
   //              kategoria: portre | paros | eskuvo | csoport | rendezveny | auto | sport | allat
   //              link: https://www.instagram.com/p/XXXXXXXXXXX/   (nem kötelező)
-  postsFolder: "photo/img/",
+  postsFolder: "img/",
   folderOrder: "desc",          // "desc": a legnagyobb számú mappa kerül előre
   // Élő oldalon (GitHub Pages) innen olvassa ki a mappák listáját:
-  github: { owner: "CsimbokDavid", repo: "jinteia_loot_analyzer", branch: "main" },
+  github: { owner: "CsimbokDavid", repo: "photo-page", branch: "master" },
   folderCacheMinutes: 60,       // ennyi ideig jegyzi meg a látogató böngészője
 
   // 1) AUTOMATIKUS: a Behold.so-ban kapott JSON feed link, pl.
@@ -40,7 +40,7 @@ window.SITE_CONFIG = {
     // {
     //   caption: "Naplemente a réten",
     //   cat: "paros",
-    //   images: ["photo/img/paros-1.jpg", "photo/img/paros-2.jpg", "photo/img/paros-3.jpg"],
+    //   images: ["img/paros-1.jpg", "img/paros-2.jpg", "img/paros-3.jpg"],
     //   link: "https://www.instagram.com/p/XXXXXXXXXXX/"   // nem kötelező
     // },
   ],

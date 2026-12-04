@@ -1,9 +1,9 @@
 # Új poszt hozzáadása a portfólióhoz
 
-Minden almappa a `photo/img/` mappában **egy lapozható poszt** az oldalon. Kódot nem kell hozzá módosítani.
+Minden almappa a `img/` mappában **egy lapozható poszt** az oldalon. Kódot nem kell hozzá módosítani.
 
 ## Lépések
-1. Hozz létre egy új mappát a `photo/img/` mappában, a meglévőknél **nagyobb sorszámmal**, például `13-nyari-portre`.
+1. Hozz létre egy új mappát a `img/` mappában, a meglévőknél **nagyobb sorszámmal**, például `13-nyari-portre`.
    - A legnagyobb sorszámú mappa jelenik meg **elsőként**, úgy, mint az Instán a legfrissebb poszt.
 2. Másold bele a képeket. A **lapozási sorrendet a fájlnév adja**, ezért érdemes így elnevezni őket: `01.jpg`, `02.jpg`, `03.jpg`, …
    - Az első kép lesz a rácsban látható borítókép.
@@ -20,7 +20,7 @@ Minden almappa a `photo/img/` mappában **egy lapozható poszt** az oldalon. Kó
 4. Commit és push. A GitHub Pages pár perc alatt frissül.
 
 ## Hogyan találja meg az oldal a mappákat?
-- **Élő oldalon (GitHub Pages):** a GitHub API-tól kéri le a repó fájllistáját. Az olvasott ágat a `photo/js/config.js` `github.branch` beállítása adja meg (alapból `main`). A látogató böngészője a listát 60 percig megjegyzi, ezért egy új poszt legfeljebb ennyi idő múlva jelenik meg annál, aki már járt az oldalon.
+- **Élő oldalon (GitHub Pages):** a GitHub API-tól kéri le a repó fájllistáját. Az olvasott ágat a `js/config.js` `github.branch` beállítása adja meg (alapból `master`). A látogató böngészője a listát 60 percig megjegyzi, ezért egy új poszt legfeljebb ennyi idő múlva jelenik meg annál, aki már járt az oldalon.
 - **Helyi gépen:** a `python -m http.server` mappalistáját olvassa. Ha a HTML fájlt dupla kattintással nyitod meg, ez nem működik.
 
 ## Átnevezés, törlés
